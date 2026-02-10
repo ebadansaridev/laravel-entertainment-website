@@ -1,61 +1,60 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🎵 Laravel Entertainment Website (Music & Video Platform)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A full-featured entertainment web application built with Laravel that allows users to browse, search, and interact with music and video content. The system includes an admin panel, user authentication, reviews, ratings, and media uploads.
 
-## About Laravel
+## 🚀 Features
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+### 👤 User Side
+- User Registration & Login (Manual Authentication)
+- Browse Music and Videos by Categories
+- Search by Name, Artist, Album, Year
+- Add Reviews and Ratings
+- Responsive UI
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 🛠️ Admin Panel
+- Manage Categories
+- Manage Music & Video Content (CRUD + File Upload)
+- Manage Users
+- View Reports
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🧰 Tech Stack
 
-## Learning Laravel
+- Laravel
+- PHP
+- MySQL
+- Blade Templates
+- Bootstrap
+- MVC Architecture
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 📸 Screenshots
+<img width="1075" height="603" alt="Screenshot 2026-02-10 17230642" src="https://github.com/user-attachments/assets/01696d59-64b1-40c1-979c-79a549bbd1ce" />
+<img width="1340" height="595" alt="Screenshot 2026-02-10 17223044" src="https://github.com/user-attachments/assets/1296debd-fd32-435a-8e3b-1c62be515a50" />
+<img width="1346" height="598" alt="Screenshot 2026-02-10 17170009" src="https://github.com/user-attachments/assets/005ffdfd-6576-443c-941f-4bd7b99bc5ff" />
+<img width="1351" height="513" alt="Screenshot 2026-02-10 1722455" src="https://github.com/user-attachments/assets/ab72ef65-3ffb-4f00-aac2-c741290d5475" />
+<img width="1344" height="445" alt="Screenshot 2026-02-10 1717242" src="https://github.com/user-attachments/assets/2a5650a3-ed1f-4573-a06f-ca41251366f1" />
+<img width="1343" height="603" alt="Screenshot 2026-02-10 1716384" src="https://github.com/user-attachments/assets/7297eed5-8a35-48cd-a0ac-2523556db331" />
+<img width="1344" height="601" alt="Screenshot 2026-02-10 1716224" src="https://github.com/user-attachments/assets/8b7d921e-7aba-4e8b-a4a7-eafe7a6550d5" />
+<img width="1342" height="599" alt="Screenshot 2026-02-10 1715524" src="https://github.com/user-attachments/assets/9f33234d-d284-4052-be4a-1021ef2899f2" />
+<img width="993" height="746" alt="Screenshot 2026-02-10 1715324" src="https://github.com/user-attachments/assets/00cab387-f818-4bbb-9d5d-6f1bbfdfcb00" />
+<img width="1350" height="767" alt="Screenshot 2026-02-10 1714453" src="https://github.com/user-attachments/assets/856f1d64-6591-40d5-b5c9-41e6de357405" />
+<img width="1350" height="767" alt="Screenshot 2026-02-10 171445" src="https://github.com/user-attachments/assets/5510a5b3-481c-46b0-b38e-5f81296a9522" />
+<img width="1350" height="759" alt="Screenshot 2026-02-10 171419" src="https://github.com/user-attachments/assets/d2386dbb-b9a5-48e4-80bb-c3c508607449" />
+<img width="1348" height="594" alt="Screenshot 2026-02-10 171745323" src="https://github.com/user-attachments/assets/9515bbb0-24b6-4544-bb35-1ceba2dfa3ad" />
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ⚙️ Installation
 
-## Laravel Sponsors
+```bash
+git clone https://github.com/your-username/laravel-entertainment-website.git
+cd laravel-entertainment-website
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan serve
+```
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## 👨‍💻 Author
 
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+**Ebad Ansari**  
+Software Engineering Student | Laravel Developer
